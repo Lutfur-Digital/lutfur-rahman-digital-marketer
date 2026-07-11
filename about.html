@@ -136,10 +136,11 @@ footer{background:var(--card);border-top:1px solid var(--border);padding:3.25rem
 .sh-dv{width:48px;height:3px;background:linear-gradient(90deg,var(--blue),var(--blue-l));border-radius:2px;margin:.85rem auto 0;}
 
 /* STAT CARD */
-.stat-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;text-align:center;transition:border-color .2s;}
-.stat-card:hover{border-color:rgba(33,150,243,.35);}
-.stat-n{font-size:2rem;font-weight:800;color:var(--blue-l);font-family:'Playfair Display',serif;}
-.stat-l{font-size:.8rem;color:var(--muted);margin-top:.25rem;}
+.stat-card{background:var(--card);border:1px solid rgba(33,150,243,.35);border-radius:var(--r);padding:1.75rem 1.5rem;text-align:center;transition:all .3s;box-shadow:0 0 18px rgba(33,150,243,.18),0 0 40px rgba(33,150,243,.08);position:relative;overflow:hidden;}
+.stat-card::before{content:'';position:absolute;inset:0;border-radius:var(--r);background:linear-gradient(135deg,rgba(33,150,243,.07),transparent);pointer-events:none;}
+.stat-card:hover{border-color:rgba(33,150,243,.7);box-shadow:0 0 28px rgba(33,150,243,.35),0 0 60px rgba(33,150,243,.15);transform:translateY(-4px);}
+.stat-n{font-size:2.6rem;font-weight:800;color:var(--blue-l);font-family:'Playfair Display',serif;text-shadow:0 0 20px rgba(33,150,243,.5);line-height:1;}
+.stat-l{font-size:.88rem;color:var(--blue-l);margin-top:.5rem;font-weight:600;letter-spacing:.3px;}
 
 /* BUTTONS */
 .btn-p{background:var(--blue);color:#fff;padding:.78rem 2rem;border-radius:50px;font-weight:600;font-size:.92rem;transition:all .25s;display:inline-flex;align-items:center;gap:8px;border:2px solid var(--blue);}
@@ -222,7 +223,7 @@ footer{background:var(--card);border-top:1px solid var(--border);padding:3.25rem
     <div class="stat-card"><div class="stat-n">3+</div><div class="stat-l">Years Experience</div></div>
     <div class="stat-card"><div class="stat-n">50+</div><div class="stat-l">Projects Completed</div></div>
     <div class="stat-card"><div class="stat-n">30+</div><div class="stat-l">Happy Clients</div></div>
-    <div class="stat-card"><div class="stat-n">100%</div><div class="stat-l">Satisfaction Rate</div></div>
+    <div class="stat-card"><div class="stat-n">90%</div><div class="stat-l">Satisfaction Rate</div></div>
   </div>
 </main>
 <section class="cta"><div class="cta-in">
